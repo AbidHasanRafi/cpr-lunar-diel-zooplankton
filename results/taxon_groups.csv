@@ -1,0 +1,414 @@
+Accepted_ID,Taxon_Name,WoRMS_Name,Aphia_ID,DRI,counting_method,size_class,group
+40,Calanus finmarchicus,Calanus finmarchicus,104464.0,1958,1,large zooplankton (>=2 mm),Copepods
+41,Calanus helgolandicus,Calanus helgolandicus,104466.0,1958,1,large zooplankton (>=2 mm),Copepods
+42,Calanus glacialis,Calanus glacialis,104465.0,1958,1,large zooplankton (>=2 mm),Copepods
+43,Calanus V-VI Total (Atlantic-fin hel glac),Calanus,104152.0,1958,1,large zooplankton (>=2 mm),Copepods
+44,Calanus hyperboreus,Calanus hyperboreus,104467.0,1958,1,large zooplankton (>=2 mm),Copepods
+45,Neocalanus gracilis,Neocalanus gracilis,104471.0,1958,1,large zooplankton (>=2 mm),Copepods
+47,Nannocalanus minor,Nannocalanus minor,104469.0,1958,1,large zooplankton (>=2 mm),Copepods
+48,Calanoides carinatus,Calanoides carinatus,104462.0,1958,1,large zooplankton (>=2 mm),Copepods
+50,Rhincalanus nasutus,Rhincalanus nasutus,104543.0,1958,1,large zooplankton (>=2 mm),Copepods
+51,Euchirella rostrata,Euchirella rostrata,104303.0,1958,1,large zooplankton (>=2 mm),Copepods
+53,Euchaeta acuta,Euchaeta acuta,104550.0,1958,1,large zooplankton (>=2 mm),Copepods
+55,Metridia lucens,Metridia lucens,104633.0,1958,1,large zooplankton (>=2 mm),Copepods
+56,Metridia longa,Metridia longa,104632.0,1958,1,large zooplankton (>=2 mm),Copepods
+57,Pleuromamma robusta,Pleuromamma robusta,104642.0,1958,1,large zooplankton (>=2 mm),Copepods
+58,Pleuromamma abdominalis,Pleuromamma abdominalis,104637.0,1958,1,large zooplankton (>=2 mm),Copepods
+59,Pleuromamma borealis,Pleuromamma borealis,104638.0,1958,1,large zooplankton (>=2 mm),Copepods
+60,Pleuromamma gracilis,Pleuromamma gracilis,104639.0,1958,1,large zooplankton (>=2 mm),Copepods
+61,Candacia armata,Candacia armata,104474.0,1958,1,large zooplankton (>=2 mm),Copepods
+62,Labidocera spp. (Unidentified),Labidocera,104208.0,1958,1,large zooplankton (>=2 mm),Copepods
+80,Tomopteris spp.,Tomopteris,129715.0,1958,1,large zooplankton (>=2 mm),Other zooplankton/protozoa
+81,Gammaridea,Gammaridea,1207.0,1958,1,large zooplankton (>=2 mm),Amphipods
+82,Hyperiidea (Total),Hyperiidea,1205.0,1958,1,large zooplankton (>=2 mm),Amphipods
+83,Decapoda larvae (Total),Decapoda larvae,1130.0,1958,1,large zooplankton (>=2 mm),Other crustaceans
+84,Clione limacina,Clione limacina,139178.0,1958,1,large zooplankton (>=2 mm),Molluscs
+88,Euphausiacea Total,Euphausiacea,1128.0,1958,1,large zooplankton (>=2 mm),Euphausiids
+89,Chaetognatha eyecount,Chaetognatha,2081.0,1958,1,large zooplankton (>=2 mm),Chaetognaths
+90,Fish eggs (Total),Fish,10194.0,1958,1,large zooplankton (>=2 mm),Fish eggs/larvae
+91,Fish larvae,Fish,10194.0,1958,1,large zooplankton (>=2 mm),Fish eggs/larvae
+310,Miracia efferata,Miracia efferata,116383.0,1965,1,large zooplankton (>=2 mm),Copepods
+319,Pontellina plumata,Pontellina plumata,104743.0,1958,1,large zooplankton (>=2 mm),Copepods
+320,Scaphocalanus echinatus,Scaphocalanus echinatus,104793.0,1965,1,large zooplankton (>=2 mm),Copepods
+325,Urocorycaeus spp.,Urocorycaeus,128639.0,1961,1,large zooplankton (>=2 mm),Copepods
+358,Pneumodermopsis canephora,Pneumodermopsis canephora,140824.0,1975,1,large zooplankton (>=2 mm),Molluscs
+369,Heterorhabdus spp. (Unidentified),Heterorhabdus,104178.0,1958,1,large zooplankton (>=2 mm),Copepods
+370,Aetideus armatus,Aetideus armatus,104275.0,1958,1,large zooplankton (>=2 mm),Copepods
+371,Amallothrix spp.,Amallothrix,104221.0,1964,1,large zooplankton (>=2 mm),Copepods
+372,Anomalocera patersoni,Anomalocera patersoni,104722.0,1958,1,large zooplankton (>=2 mm),Copepods
+373,Candacia bipinnata,Candacia bipinnata,104475.0,1965,1,large zooplankton (>=2 mm),Copepods
+374,Candacia curta,Candacia curta,104476.0,1965,1,large zooplankton (>=2 mm),Copepods
+375,Candacia ethiopica,Candacia ethiopica,104478.0,1958,1,large zooplankton (>=2 mm),Copepods
+376,Candacia longimana,Candacia longimana,104481.0,1967,1,large zooplankton (>=2 mm),Copepods
+377,Candacia norvegica,Candacia norvegica,104482.0,1968,1,large zooplankton (>=2 mm),Copepods
+378,Candacia pachydactyla,Candacia pachydactyla,104483.0,1961,1,large zooplankton (>=2 mm),Copepods
+379,Candacia tenuimana,Candacia tenuimana,104485.0,1964,1,large zooplankton (>=2 mm),Copepods
+380,Centropages bradyi,Centropages bradyi,104491.0,1958,1,large zooplankton (>=2 mm),Copepods
+382,Centropages violaceus,Centropagesolaceus,104500.0,1962,1,large zooplankton (>=2 mm),Copepods
+383,Copilia spp.,Copilia,128721.0,1963,1,large zooplankton (>=2 mm),Copepods
+386,Eucalanus hyalinus,Eucalanus hyalinus,345781.0,1958,1,large zooplankton (>=2 mm),Copepods
+393,Euchaeta marina,Euchaeta marina,104552.0,1960,1,large zooplankton (>=2 mm),Copepods
+394,Euchaeta media,Euchaeta media,104553.0,1963,1,large zooplankton (>=2 mm),Copepods
+395,Euchaeta pubera,Euchaeta pubera,104554.0,1963,1,large zooplankton (>=2 mm),Copepods
+396,Euchaeta spinosa,Euchaeta spinosa,104555.0,1958,1,large zooplankton (>=2 mm),Copepods
+398,Euchirella amoena,Euchirella amoena,104296.0,1963,1,large zooplankton (>=2 mm),Copepods
+400,Euchirella curticauda,Euchirella curticauda,104299.0,1958,1,large zooplankton (>=2 mm),Copepods
+401,Euchirella messinensis,Euchirella messinensis,414565.0,1958,1,large zooplankton (>=2 mm),Copepods
+402,Euchirella pulchra,Euchirella pulchra,104302.0,1963,1,large zooplankton (>=2 mm),Copepods
+404,Haloptilus longicornis,Haloptilus longicornis,104431.0,1958,1,large zooplankton (>=2 mm),Copepods
+405,Haloptilus spiniceps,Haloptilus spiniceps,104437.0,1963,1,large zooplankton (>=2 mm),Copepods
+407,Heterorhabdus norvegicus,Heterorhabdus norvegicus,104579.0,1958,1,large zooplankton (>=2 mm),Copepods
+408,Heterorhabdus papilliger,Heterorhabdus papilliger,104580.0,1958,1,large zooplankton (>=2 mm),Copepods
+409,Paracandacia bispinosa,Paracandacia bispinosa,104487.0,1964,1,large zooplankton (>=2 mm),Copepods
+410,Phaenna spinifera,Phaenna spinifera,104698.0,1969,1,large zooplankton (>=2 mm),Copepods
+411,Pleuromamma piseki,Pleuromamma piseki,104640.0,1960,1,large zooplankton (>=2 mm),Copepods
+412,Pleuromamma xiphias,Pleuromamma xiphias,104643.0,1958,1,large zooplankton (>=2 mm),Copepods
+413,Rhincalanus cornutus,Rhincalanus cornutus,104542.0,1958,1,large zooplankton (>=2 mm),Copepods
+414,Sapphirina spp.,Sapphirina,128722.0,1958,1,large zooplankton (>=2 mm),Copepods
+415,Scolecithrix bradyi,Scolecithrix bradyi,104820.0,1968,1,large zooplankton (>=2 mm),Copepods
+416,Scolecithrix danae,Scolecithrix danae,104821.0,1961,1,large zooplankton (>=2 mm),Copepods
+417,Scottocalanus persecans,Scottocalanus persecans,104832.0,1964,1,large zooplankton (>=2 mm),Copepods
+418,Undeuchaeta major,Undeuchaeta major,104342.0,1958,1,large zooplankton (>=2 mm),Copepods
+419,Undeuchaeta plumosa,Undeuchaeta plumosa,104343.0,1958,1,large zooplankton (>=2 mm),Copepods
+421,Undinula vulgaris,Undinulaulgaris,104473.0,1963,1,large zooplankton (>=2 mm),Copepods
+422,Xanthocalanus spp. (Unidentified),Xanthocalanus,104204.0,1966,1,large zooplankton (>=2 mm),Copepods
+423,Neocalanus robustior,Neocalanus robustior,104472.0,1967,1,large zooplankton (>=2 mm),Copepods
+424,Paracandacia simplex,Paracandacia simplex,104488.0,1958,1,large zooplankton (>=2 mm),Copepods
+425,Scaphocalanus spp. (Unidentified),Scaphocalanus,104228.0,1969,1,large zooplankton (>=2 mm),Copepods
+427,Paracandacia spp. (Unidentified),Paracandacia,104157.0,1964,1,large zooplankton (>=2 mm),Copepods
+428,Euchirella spp. (Unidentified),Euchirella,104120.0,1958,1,large zooplankton (>=2 mm),Copepods
+429,Candacia spp. (Unidentified),Candacia,104157.0,1958,1,large zooplankton (>=2 mm),Copepods
+430,Candacia varicans,Candacia varicans,104486.0,1968,1,large zooplankton (>=2 mm),Copepods
+432,Heterostylites longicornis,Heterostylites longicornis,104586.0,1970,1,large zooplankton (>=2 mm),Copepods
+434,Pleuromamma spp. (Unidentified),Pleuromamma,104191.0,1958,1,large zooplankton (>=2 mm),Copepods
+435,Undeuchaeta spp. (Unidentified),Undeuchaeta,104128.0,1958,1,large zooplankton (>=2 mm),Copepods
+440,Labidocera aestiva,Labidocera aestiva,104728.0,1976,1,large zooplankton (>=2 mm),Copepods
+449,Pycnogonida,Pycnogonida,1302.0,1958,1,large zooplankton (>=2 mm),Other zooplankton/protozoa
+450,Polychaete larvae (unidentified),Polychaete larvae,883.0,1958,1,large zooplankton (>=2 mm),Other zooplankton/protozoa
+454,Cumacea,Cumacea,1137.0,1958,1,large zooplankton (>=2 mm),Other crustaceans
+455,Sergestidae,Sergestidae,106731.0,1962,1,large zooplankton (>=2 mm),Other crustaceans
+456,Isopoda (Total),Isopoda,1131.0,1958,1,large zooplankton (>=2 mm),Other crustaceans
+457,Lepas nauplii,Lepas,106087.0,1958,1,large zooplankton (>=2 mm),Other crustaceans
+458,Mysidacea,Mysidacea,2824.0,1958,1,large zooplankton (>=2 mm),Other crustaceans
+459,Ostracoda,Ostracoda,1078.0,1958,1,large zooplankton (>=2 mm),Other crustaceans
+460,Echinoderm post larvae,Echinoderm,1806.0,1958,1,large zooplankton (>=2 mm),Other zooplankton/protozoa
+461,Cavolinia spp.,Cavolinia,137750.0,1967,1,large zooplankton (>=2 mm),Molluscs
+462,Creseis spp.,Creseis,137752.0,1970,1,large zooplankton (>=2 mm),Molluscs
+463,Diacria spp.,Diacria,137755.0,1958,1,large zooplankton (>=2 mm),Molluscs
+464,Clio spp.,Clio,137751.0,1958,1,large zooplankton (>=2 mm),Molluscs
+466,Pterotrachea spp.,Pterotrachea,138009.0,1961,1,large zooplankton (>=2 mm),Molluscs
+467,Parasitic Nematoda,Parasitic Nematoda,799.0,1958,1,large zooplankton (>=2 mm),Other zooplankton/protozoa
+471,Cephalopoda larvae,Cephalopoda,11707.0,1958,1,large zooplankton (>=2 mm),Molluscs
+472,Firoloida spp.,Firoloida,138008.0,1958,1,large zooplankton (>=2 mm),Molluscs
+473,Notobranchaea spp.,Notobranchaea,138257.0,1971,1,large zooplankton (>=2 mm),Molluscs
+475,Carinaria spp.,Carinaria,137746.0,1970,1,large zooplankton (>=2 mm),Molluscs
+476,Cuvierina spp.,Cuvierina,137753.0,1968,1,large zooplankton (>=2 mm),Molluscs
+480,Gymnosomata (Unidentified),Gymnosomata,164.0,1958,1,large zooplankton (>=2 mm),Molluscs
+488,Peraclis spp.,Peraclis,138327.0,1962,1,large zooplankton (>=2 mm),Molluscs
+509,Stomatopoda,Stomatopoda,14355.0,1958,1,large zooplankton (>=2 mm),Other crustaceans
+510,Branchiostoma lanceolatum,Branchiostoma lanceolatum,104906.0,1958,1,large zooplankton (>=2 mm),Other zooplankton/protozoa
+601,Haloptilus acutifrons,Haloptilus acutifrons,104422.0,1999,1,large zooplankton (>=2 mm),Copepods
+604,Augaptilus spp.,Augaptilus,104137.0,1982,1,large zooplankton (>=2 mm),Copepods
+626,Amphipoda (Unidentified),Amphipoda,1135.0,2009,1,large zooplankton (>=2 mm),Amphipods
+955,Pseudochirella spp.,Pseudochirella,104126.0,1985,1,large zooplankton (>=2 mm),Copepods
+961,Labidocera acutifrons,Labidocera acutifrons,104727.0,1991,1,large zooplankton (>=2 mm),Copepods
+963,Oculosetella gracilis,Oculosetella gracilis,116384.0,1992,1,large zooplankton (>=2 mm),Copepods
+977,Salpidae (Total),Salpidae,137217.0,1958,1,large zooplankton (>=2 mm),Tunicates
+978,Doliolidae,Doliolidae,137215.0,1958,1,large zooplankton (>=2 mm),Tunicates
+985,Alteutha spp.,Alteutha,115427.0,1994,1,large zooplankton (>=2 mm),Copepods
+988,Pontellopsis regalis,Pontellopsis regalis,104745.0,2001,1,large zooplankton (>=2 mm),Copepods
+997,Corycaeus speciosus,Corycaeus speciosus,128800.0,1997,1,large zooplankton (>=2 mm),Copepods
+999,Lucifer spp.,Lucifer,,1997,1,large zooplankton (>=2 mm),Other crustaceans
+1570,Neocalanus spp. (unidentified),Neocalanus,104155.0,2000,1,large zooplankton (>=2 mm),Copepods
+1574,Paraeuchaeta spp.,Paraeuchaeta,196874.0,2006,1,large zooplankton (>=2 mm),Copepods
+1576,Scolecithrix spp. (Unidentified),Scolecithrix,104230.0,1999,1,large zooplankton (>=2 mm),Copepods
+1577,Mollusca (Unidentified),Mollusca,51.0,1999,1,large zooplankton (>=2 mm),Molluscs
+1592,Lepas cypris,Lepas cypris,106087.0,2002,1,large zooplankton (>=2 mm),Other crustaceans
+1593,Pontellidae (Unidentified),Pontellidae,104097.0,2002,1,large zooplankton (>=2 mm),Copepods
+1599,Heterophryxus appendiculatus,Heterophryxus appendiculatus,260629.0,2004,1,large zooplankton (>=2 mm),Other crustaceans
+1618,Pipefish,Pipefish,127379.0,2006,1,large zooplankton (>=2 mm),Fish eggs/larvae
+1622,Heterorhabdus oikoumenikis,Heterorhabdus oikoumenikis,346540.0,2005,1,large zooplankton (>=2 mm),Copepods
+1677,Metridia spp. (V-VI) (unidentified),Metridia,104190.0,2007,1,large zooplankton (>=2 mm),Copepods
+1678,Brachiopod larvae,Brachiopod larvae,1803.0,2015,1,large zooplankton (>=2 mm),Other zooplankton/protozoa
+5500,Ammodytidae,Ammodytidae,125516.0,2006,1,large zooplankton (>=2 mm),Fish eggs/larvae
+10066,Siphonostomatoida,Siphonostomatoida,1104.0,1958,1,large zooplankton (>=2 mm),Copepods
+10069,Monstrilloida,Monstrilloida,1106.0,2014,1,large zooplankton (>=2 mm),Copepods
+10588,Mesocalanus tenuicornis,Mesocalanus tenuicornis,104468.0,1958,1,large zooplankton (>=2 mm),Copepods
+10593,Caprelloidea,Caprelloidea,196121.0,1958,1,large zooplankton (>=2 mm),Amphipods
+10594,Aetideus giesbrechti,Aetideus giesbrechti,104276.0,1964,1,large zooplankton (>=2 mm),Copepods
+10595,Aetideus spp. (Unidentified),Aetideus,104112.0,2002,1,large zooplankton (>=2 mm),Copepods
+10596,Subeucalanus crassus,Subeucalanus crassus,104544.0,1958,1,large zooplankton (>=2 mm),Copepods
+10598,Subeucalanus monachus,Subeucalanus monachus,104545.0,1965,1,large zooplankton (>=2 mm),Copepods
+10599,Subeucalanus mucronatus,Subeucalanus mucronatus,104546.0,1964,1,large zooplankton (>=2 mm),Copepods
+10600,Subeucalanus pileatus,Subeucalanus pileatus,104547.0,1967,1,large zooplankton (>=2 mm),Copepods
+10601,Eucalanidae (unidentified),Eucalanidae,104085.0,1958,1,large zooplankton (>=2 mm),Copepods
+10602,Paraeuchaeta glacialis,Paraeuchaeta glacialis,104560.0,1964,1,large zooplankton (>=2 mm),Copepods
+10603,Paraeuchaeta gracilis,Paraeuchaeta gracilis,104561.0,1958,1,large zooplankton (>=2 mm),Copepods
+10604,Paraeuchaeta hebes,Paraeuchaeta hebes,104563.0,1958,1,large zooplankton (>=2 mm),Copepods
+10605,Paraeuchaeta norvegica,Paraeuchaeta norvegica,104566.0,1958,1,large zooplankton (>=2 mm),Copepods
+10606,Euchaetidae (unidentified),Euchaetidae,104086.0,1958,1,large zooplankton (>=2 mm),Copepods
+10607,Paraeuchaeta tonsa,Paraeuchaeta tonsa,359879.0,1958,1,large zooplankton (>=2 mm),Copepods
+10608,Gaetanus spp. (unidentified),Gaetanus,104121.0,1963,1,large zooplankton (>=2 mm),Copepods
+10609,Gaetanus tenuispinus,Gaetanus tenuispinus,237965.0,1974,1,large zooplankton (>=2 mm),Copepods
+10610,Parathalestris croni,Parathalestris croni,724226.0,1958,1,large zooplankton (>=2 mm),Copepods
+10695,Aetideus acutus,Aetideus acutus,104273.0,2012,1,large zooplankton (>=2 mm),Copepods
+10703,Atlanta/Oxygyrus,Atlanta/Oxygyrus,22990.0,2014,1,large zooplankton (>=2 mm),Molluscs
+10737,Corolla-like mollusc,Corolla-like mollusc,137873.0,2016,1,large zooplankton (>=2 mm),Molluscs
+1,Calanus I-IV,Calanus,104152.0,1958,2,small zooplankton (<2 mm),Copepods
+3,Para-Pseudocalanus spp.,Para-Pseudocalanus,104165.0,1958,2,small zooplankton (<2 mm),Copepods
+4,Temora longicornis,Temora longicornis,104878.0,1958,2,small zooplankton (<2 mm),Copepods
+5,Acartia spp. (unidentified),Acartia,104108.0,1958,2,small zooplankton (<2 mm),Copepods
+6,Centropages typicus,Centropages typicus,104499.0,1958,2,small zooplankton (<2 mm),Copepods
+7,Centropages hamatus,Centropages hamatus,104496.0,1958,2,small zooplankton (<2 mm),Copepods
+8,Isias clavipes,Isias clavipes,104501.0,1958,2,small zooplankton (<2 mm),Copepods
+9,Clausocalanus spp.,Clausocalanus,104161.0,1958,2,small zooplankton (<2 mm),Copepods
+10,Oithona spp.,Oithona,106485.0,1958,2,small zooplankton (<2 mm),Copepods
+11,Corycaeus spp.,Corycaeus,128634.0,1958,2,small zooplankton (<2 mm),Copepods
+12,Calanus Total Traverse,Calanus,104152.0,1958,2,small zooplankton (<2 mm),Copepods
+13,Total Copepods,Copepods,1080.0,1958,2,small zooplankton (<2 mm),Copepods
+19,Centropages furcatus,Centropages furcatus,104495.0,1974,2,small zooplankton (<2 mm),Copepods
+21,Farranula gracilis,Farranula gracilis,128813.0,1974,2,small zooplankton (<2 mm),Copepods
+22,Farranula spp. (Unidentified),Farranula,128636.0,1974,2,small zooplankton (<2 mm),Copepods
+30,Podon spp.,Podon,106269.0,1958,2,small zooplankton (<2 mm),Other crustaceans
+31,Evadne spp.,Evadne,106267.0,1958,2,small zooplankton (<2 mm),Other crustaceans
+34,Chaetognatha Traverse,Chaetognatha,2081.0,1958,2,small zooplankton (<2 mm),Chaetognaths
+35,Cyphonautes,Cyphonautes,146142.0,1958,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+36,Echinoderm larvae,Echinoderm,1806.0,1958,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+39,Clione shells,Clione,137793.0,1958,2,small zooplankton (<2 mm),Molluscs
+134,Dictyocysta spp.,Dictyocysta,196834.0,1996,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+135,Parafavella gigantea,Parafavella gigantea,196837.0,1996,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+148,Penilia avirostris,Penilia avirostris,106272.0,1997,2,small zooplankton (<2 mm),Other crustaceans
+197,Halosphaera spp.,Halosphaera,134528.0,1996,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+270,Favella serrata,Favella serrata,196835.0,1996,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+300,Acartia danae,Acartia danae,346026.0,1964,2,small zooplankton (<2 mm),Copepods
+301,Acrocalanus spp.,Acrocalanus,104192.0,1961,2,small zooplankton (<2 mm),Copepods
+303,Candacia I-IV,Candacia,104157.0,1958,2,small zooplankton (<2 mm),Copepods
+304,Ctenocalanus vanus,Ctenocalanus vanus,104510.0,1959,2,small zooplankton (<2 mm),Copepods
+306,Harpacticoida Total Traverse,Harpacticoida,1102.0,1958,2,small zooplankton (<2 mm),Copepods
+307,Euterpina acutifrons,Euterpina acutifrons,116162.0,1964,2,small zooplankton (<2 mm),Copepods
+309,Macrosetella gracilis,Macrosetella gracilis,116382.0,1965,2,small zooplankton (<2 mm),Copepods
+311,Lubbockia spp.,Lubbockia,128672.0,1958,2,small zooplankton (<2 mm),Copepods
+312,Lucicutia spp.,Lucicutia,104183.0,1958,2,small zooplankton (<2 mm),Copepods
+313,Mecynocera clausi,Mecynocera clausi,104616.0,1958,2,small zooplankton (<2 mm),Copepods
+314,Metridia I-IV,Metridia,104190.0,1958,2,small zooplankton (<2 mm),Copepods
+315,Metridia Total traverse,Metridia,104190.0,1958,2,small zooplankton (<2 mm),Copepods
+316,Microcalanus spp.,Microcalanus,104164.0,1958,2,small zooplankton (<2 mm),Copepods
+321,Scolecithricella spp.,Scolecithricella,104229.0,1958,2,small zooplankton (<2 mm),Copepods
+322,Temora stylifera,Temora stylifera,104879.0,1963,2,small zooplankton (<2 mm),Copepods
+323,Temora turbinata,Temora turbinata,104880.0,1968,2,small zooplankton (<2 mm),Copepods
+324,Tortanus discaudatus,Tortanus discaudatus,157684.0,1961,2,small zooplankton (<2 mm),Copepods
+326,Copepod nauplii,Copepod,1080.0,1958,2,small zooplankton (<2 mm),Copepods
+328,Acartia negligens,Acartia negligens,346030.0,1970,2,small zooplankton (<2 mm),Copepods
+329,Diaixis hibernica,Diaixis hibernica,104521.0,1962,2,small zooplankton (<2 mm),Copepods
+347,Copepod eggs,Copepod,1080.0,1993,2,small zooplankton (<2 mm),Copepods
+350,Cirripede larvae (Total),Cirripede,1082.0,1958,2,small zooplankton (<2 mm),Other crustaceans
+351,Euphausiacea calyptopis,Euphausiacea,1128.0,1958,2,small zooplankton (<2 mm),Euphausiids
+352,Euphausiacea nauplii,Euphausiacea,1128.0,1961,2,small zooplankton (<2 mm),Euphausiids
+353,Euphausiacea eggs,Euphausiacea,1128.0,1961,2,small zooplankton (<2 mm),Euphausiids
+354,Foraminifera (Total),Foraminifera,1410.0,1993,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+355,Radiolaria Total,Radiolaria,582421.0,1993,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+357,Zoothamnium pelagicum,Zoothamnium pelagicum,196832.0,1992,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+431,Centropages spp. (Unidentified),Centropages,104159.0,1958,2,small zooplankton (<2 mm),Copepods
+634,Ptychocylis spp.,Ptychocylis,196838.0,1996,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+805,Tintinnopsis spp.,Tintinnopsis,163780.0,1996,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+807,Pacillina arctica incertae sedis,Pacillina arctica,196768.0,1996,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+813,Spiny egg (Candacia egg),Candacia,104157.0,1997,2,small zooplankton (<2 mm),Copepods
+946,Rotifer eggs,Rotifer,14260.0,1980,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+951,Spindelei,Spindelei,119723.0,1983,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+974,Fusopsis incertae sedis,Fusopsis incertae sedis,178847.0,1977,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+1543,Echinospira larvae,Echinospira,102.0,1999,2,small zooplankton (<2 mm),Molluscs
+1549,Acartia tonsa,Acartia tonsa,345943.0,2002,2,small zooplankton (<2 mm),Copepods
+1551,Centropages abdominalis,Centropages abdominalis,196774.0,2002,2,small zooplankton (<2 mm),Copepods
+1588,Thecosomata (Pacific),Thecosomata,23020.0,2002,2,small zooplankton (<2 mm),Molluscs
+1608,Acantharia spp,Acantharia,586732.0,2004,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+1609,Radiolaria non-Acantharian,Radiolaria,582421.0,2004,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+1628,Paracalanus spp.,Paracalanus,104196.0,2008,2,small zooplankton (<2 mm),Copepods
+1629,Microsetella spp.,Microsetella,115341.0,2005,2,small zooplankton (<2 mm),Copepods
+1644,Ctenocalanus spp. (Unidentified),Ctenocalanus,104162.0,2005,2,small zooplankton (<2 mm),Copepods
+1648,Small Calanoid copepod (Unidentified),copepod,1100.0,2005,2,small zooplankton (<2 mm),Copepods
+1654,Thecosomata (Antarctic),Thecosomata,23020.0,2005,2,small zooplankton (<2 mm),Molluscs
+10031,Appendicularia,Appendicularia,146421.0,1958,2,small zooplankton (<2 mm),Tunicates
+10532,Nematocysts (+),Nematocysts,1267.0,2011,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+10587,Clytemnestridae,Clytemnestridae,587514.0,1965,2,small zooplankton (<2 mm),Copepods
+10590,Bivalvia larvae,Bivalvia,105.0,1958,2,small zooplankton (<2 mm),Molluscs
+10671,Tintinnida Total,Tintinnida,732976.0,1993,2,small zooplankton (<2 mm),Other zooplankton/protozoa
+10673,Thecosomata (North Atlantic),Thecosomata,23020.0,1958,2,small zooplankton (<2 mm),Molluscs
+10742,Pseudocalanus spp. adult Total,Pseudocalanus,104165.0,1958,2,small zooplankton (<2 mm),Copepods
+10749,Cladocera unidentified,Cladocera,1076.0,2018,2,small zooplankton (<2 mm),Other crustaceans
+101,Paralia sulcata,Paralia sulcata,149055.0,1958,3,phytoplankton,Diatoms
+102,Skeletonema costatum,Skeletonema costatum,149074.0,1958,3,phytoplankton,Diatoms
+103,Thalassiosira spp.,Thalassiosira,148912.0,1958,3,phytoplankton,Diatoms
+104,Dactyliosolen antarcticus,Dactyliosolen antarcticus,179785.0,1958,3,phytoplankton,Diatoms
+107,Rhizosolenia styliformis,Rhizosolenia styliformis,149629.0,1958,3,phytoplankton,Diatoms
+108,Rhizosolenia hebetata semispina,Rhizosolenia hebetata semispina,149070.0,1958,3,phytoplankton,Diatoms
+112,Chaetoceros(Hyalochaete) spp.,Chaetoceros,370366.0,1958,3,phytoplankton,Diatoms
+113,Chaetoceros(Phaeoceros) spp.,Chaetoceros,370367.0,1958,3,phytoplankton,Diatoms
+114,Odontella sinensis,Odontella sinensis,149095.0,1958,3,phytoplankton,Diatoms
+116,Thalassiothrix longissima,Thalassiothrix longissima,157083.0,1958,3,phytoplankton,Diatoms
+117,Thalassionema nitzschioides,Thalassionema nitzschioides,985570.0,1958,3,phytoplankton,Diatoms
+121,Ceratium fusus,Ceratium fusus,840626.0,1958,3,phytoplankton,Dinoflagellates
+122,Ceratium furca,Ceratium furca,840627.0,1958,3,phytoplankton,Dinoflagellates
+123,Ceratium lineatum,Ceratium lineatum,837459.0,1958,3,phytoplankton,Dinoflagellates
+124,Ceratium tripos,Ceratium tripos,495363.0,1958,3,phytoplankton,Dinoflagellates
+125,Ceratium macroceros,Ceratium macroceros,841260.0,1958,3,phytoplankton,Dinoflagellates
+126,Ceratium horridum,Ceratium horridum,837453.0,1958,3,phytoplankton,Dinoflagellates
+127,Ceratium longipes,Ceratium longipes,841259.0,1958,3,phytoplankton,Dinoflagellates
+128,Ceratium arcticum,Ceratium arcticum,836815.0,1958,3,phytoplankton,Dinoflagellates
+130,Dinoflagellate cysts (Total),Dinoflagellate,19542.0,1993,3,phytoplankton,Dinoflagellates
+131,Ceratium kofoidii,Ceratium kofoidii,837456.0,1974,3,phytoplankton,Dinoflagellates
+132,Pyrophacus spp.,Pyrophacus,109555.0,1975,3,phytoplankton,Dinoflagellates
+133,Polykrikos schwartzii cysts,Polykrikos schwartzii,109901.0,1993,3,phytoplankton,Dinoflagellates
+151,Actinoptychus spp.,Actinoptychus,148947.0,1960,3,phytoplankton,Diatoms
+152,Asteromphalus spp.,Asteromphalus,162254.0,1958,3,phytoplankton,Diatoms
+154,Bacteriastrum spp.,Bacteriastrum,149118.0,1958,3,phytoplankton,Diatoms
+155,Bellerochea malleus,Bellerochea malleus,149306.0,1958,3,phytoplankton,Diatoms
+156,Biddulphia alternans,Biddulphia alternans,699394.0,1958,3,phytoplankton,Diatoms
+157,Odontella aurita,Odontella aurita,149050.0,1958,3,phytoplankton,Diatoms
+160,Odontella regia,Odontella regia,149662.0,1958,3,phytoplankton,Diatoms
+161,Odontella rhombus,Odontella rhombus,163288.0,1958,3,phytoplankton,Diatoms
+162,Cerataulina pelagica,Cerataulina pelagica,149619.0,1958,3,phytoplankton,Diatoms
+163,Climacodium frauenfeldianum,Climacodium frauenfeldianum,196804.0,1963,3,phytoplankton,Diatoms
+165,Coscinodiscus concinnus,Coscinodiscus concinnus,148992.0,1958,3,phytoplankton,Diatoms
+166,Coscinodiscus spp. (Unidentified),Coscinodiscus,148917.0,1958,3,phytoplankton,Diatoms
+167,Detonula confervacea,Detonula confervacea,149286.0,1963,3,phytoplankton,Diatoms
+168,Ditylum brightwellii,Ditylum brightwellii,149023.0,1958,3,phytoplankton,Diatoms
+169,Eucampia zodiacus,Eucampia zodiacus,149131.0,1958,3,phytoplankton,Diatoms
+171,Guinardia flaccida,Guinardia flaccida,149132.0,1958,3,phytoplankton,Diatoms
+172,Gyrosigma spp.,Gyrosigma,149033.0,1958,3,phytoplankton,Diatoms
+173,Hemiaulus spp.,Hemiaulus,163248.0,1959,3,phytoplankton,Diatoms
+175,Leptocylindrus danicus,Leptocylindrus danicus,149106.0,1958,3,phytoplankton,Diatoms
+176,Navicula spp.,Navicula,149142.0,1958,3,phytoplankton,Diatoms
+177,Cylindrotheca closterium,Cylindrotheca closterium,149004.0,1958,3,phytoplankton,Diatoms
+178,Rhaphoneis amphiceros,Rhaphoneis amphiceros,149066.0,1958,3,phytoplankton,Diatoms
+179,Planktoniella sol,Planktoniella sol,196815.0,1961,3,phytoplankton,Diatoms
+180,Rhizosolenia acuminata,Rhizosolenia acuminata,196805.0,1961,3,phytoplankton,Diatoms
+182,Rhizosolenia bergonii,Rhizosolenia bergonii,196811.0,1958,3,phytoplankton,Diatoms
+187,Rhizosolenia setigera,Rhizosolenia setigera,149115.0,1958,3,phytoplankton,Diatoms
+190,Stephanopyxis spp.,Stephanopyxis,149630.0,1958,3,phytoplankton,Diatoms
+192,Surirella spp.,Surirella,149084.0,1960,3,phytoplankton,Diatoms
+194,Phaeocystis pouchetii,Phaeocystis pouchetii,115106.0,1958,3,phytoplankton,Diatoms
+195,Coccolithaceae (Total),Coccolithaceae,178597.0,1993,3,phytoplankton,Other phytoplankton
+196,Pterosperma spp. (Total),Pterosperma,160595.0,1968,3,phytoplankton,Other phytoplankton
+198,Silicoflagellates,Silicoflagellates,157256.0,1993,3,phytoplankton,Other phytoplankton
+200,Odontella mobiliensis,Odontella mobiliensis,164116.0,1958,3,phytoplankton,Diatoms
+203,Pachysphaera spp.,Pachysphaera,160594.0,1973,3,phytoplankton,Other phytoplankton
+217,Ceratium falcatum,Ceratium falcatum,837220.0,1977,3,phytoplankton,Dinoflagellates
+219,Ceratium breve,Ceratium breve,841189.0,1974,3,phytoplankton,Dinoflagellates
+220,Amphisolenia spp.,Amphisolenia,109459.0,1967,3,phytoplankton,Dinoflagellates
+221,Ceratium arietinum,Ceratium arietinum,841182.0,1958,3,phytoplankton,Dinoflagellates
+222,Ceratium azoricum,Ceratium azoricum,837310.0,1958,3,phytoplankton,Dinoflagellates
+223,Ceratium belone,Ceratium belone,841184.0,1959,3,phytoplankton,Dinoflagellates
+224,Ceratium bucephalum,Ceratium bucephalum,841190.0,1958,3,phytoplankton,Dinoflagellates
+225,Ceratium buceros,Ceratium buceros,841191.0,1958,3,phytoplankton,Dinoflagellates
+226,Ceratium candelabrum,Ceratium candelabrum,841193.0,1958,3,phytoplankton,Dinoflagellates
+227,Ceratium carriense,Ceratium carriense,837448.0,1958,3,phytoplankton,Dinoflagellates
+228,Ceratium compressum,Ceratium compressum,841199.0,1963,3,phytoplankton,Dinoflagellates
+229,Ceratium declinatum,Ceratium declinatum,841202.0,1959,3,phytoplankton,Dinoflagellates
+230,Ceratium extensum,Ceratium extensum,837460.0,1958,3,phytoplankton,Dinoflagellates
+231,Ceratium gibberum,Ceratium gibberum,837222.0,1958,3,phytoplankton,Dinoflagellates
+232,Ceratium hexacanthum,Ceratium hexacanthum,841248.0,1958,3,phytoplankton,Dinoflagellates
+233,Ceratium inflatum,Ceratium inflatum,837455.0,1965,3,phytoplankton,Dinoflagellates
+234,Ceratium karstenii,Ceratium karstenii,841256.0,1964,3,phytoplankton,Dinoflagellates
+235,Ceratium lamellicorne,Ceratium lamellicorne,837457.0,1965,3,phytoplankton,Dinoflagellates
+236,Ceratium lunula,Ceratium lunula,837229.0,1958,3,phytoplankton,Dinoflagellates
+237,Ceratium massiliense,Ceratium massiliense,841261.0,1958,3,phytoplankton,Dinoflagellates
+238,Ceratium minutum,Ceratium minutum,841263.0,1958,3,phytoplankton,Dinoflagellates
+239,Ceratium pavillardii,Ceratium pavillardii,841744.0,1959,3,phytoplankton,Dinoflagellates
+240,Ceratium pentagonum,Ceratium pentagonum,841746.0,1958,3,phytoplankton,Dinoflagellates
+241,Ceratium petersii,Ceratium petersii,1455969.0,1965,3,phytoplankton,Dinoflagellates
+242,Ceratium platycorne,Ceratium platycorne,837461.0,1958,3,phytoplankton,Dinoflagellates
+243,Ceratium praelongum,Ceratium praelongum,841748.0,1966,3,phytoplankton,Dinoflagellates
+244,Ceratium pulchellum,Ceratium pulchellum,841751.0,1958,3,phytoplankton,Dinoflagellates
+245,Ceratium setaceum,Ceratium setaceum,837446.0,1958,3,phytoplankton,Dinoflagellates
+246,Ceratium teres,Ceratium teres,1381154.0,1958,3,phytoplankton,Dinoflagellates
+247,Ceratium trichoceros,Ceratium trichoceros,842517.0,1961,3,phytoplankton,Dinoflagellates
+248,Ceratium vultur,Ceratium vultur,838205.0,1965,3,phytoplankton,Dinoflagellates
+249,Ceratocorys spp.,Ceratocorys,109507.0,1964,3,phytoplankton,Dinoflagellates
+250,Cladopyxis spp.,Cladopyxis,109509.0,1965,3,phytoplankton,Dinoflagellates
+251,Dinophysis spp. Total,Dinophysis,109462.0,1958,3,phytoplankton,Dinoflagellates
+253,Gonyaulax spp.,Gonyaulax,109519.0,1960,3,phytoplankton,Dinoflagellates
+254,Oxytoxum spp.,Oxytoxum,109528.0,1958,3,phytoplankton,Dinoflagellates
+255,Protoperidinium spp.,Protoperidinium,109553.0,1958,3,phytoplankton,Dinoflagellates
+256,Histioneis spp.,Histioneis,109463.0,1973,3,phytoplankton,Dinoflagellates
+257,Podolampas spp.,Podolampas,109550.0,1960,3,phytoplankton,Dinoflagellates
+258,Pronoctiluca pelagica,Pronoctiluca pelagica,109903.0,1958,3,phytoplankton,Dinoflagellates
+259,Prorocentrum spp. Total,Prorocentrum,109566.0,1958,3,phytoplankton,Dinoflagellates
+261,Ceratium contortum,Ceratium contortum,841200.0,1969,3,phytoplankton,Dinoflagellates
+262,Ceratium falcatiforme,Ceratium falcatiforme,837221.0,1969,3,phytoplankton,Dinoflagellates
+263,Ceratium longirostrum,Ceratium longirostrum,837227.0,1969,3,phytoplankton,Dinoflagellates
+264,Ptychodiscus noctiluca,Ptychodiscus noctiluca,109888.0,1969,3,phytoplankton,Dinoflagellates
+265,Centrodinium spp.,Centrodinium,109526.0,1970,3,phytoplankton,Dinoflagellates
+266,Cystodinium spp.,Cystodinium,196830.0,1967,3,phytoplankton,Dinoflagellates
+267,Ornithocercus spp.,Ornithocercus,109464.0,1970,3,phytoplankton,Dinoflagellates
+268,Pyrocystis spp.,Pyrocystis,109571.0,1965,3,phytoplankton,Dinoflagellates
+269,Ceratium ranipes,Ceratium ranipes,837234.0,1971,3,phytoplankton,Dinoflagellates
+271,Glenodinium spp.,Glenodinium,109538.0,1966,3,phytoplankton,Dinoflagellates
+275,Gymnodinium spp.,Gymnodinium,109475.0,1974,3,phytoplankton,Dinoflagellates
+276,Katodinium spp.,Katodinium,109477.0,1975,3,phytoplankton,Dinoflagellates
+750,Noctiluca scintillans,Noctiluca scintillans,109921.0,1981,3,phytoplankton,Dinoflagellates
+806,Hexasterias problematica,Hexasterias problematica,172818.0,1996,3,phytoplankton,Dinoflagellates
+818,Phalacroma spp.,Phalacroma,109466.0,1996,3,phytoplankton,Dinoflagellates
+947,Diploneis spp.,Diploneis,149018.0,1981,3,phytoplankton,Diatoms
+950,Scrippsiella spp.,Scrippsiella,109545.0,1982,3,phytoplankton,Dinoflagellates
+956,Blepharocysta paulsenii,Blepharocysta paulsenii,110178.0,1987,3,phytoplankton,Dinoflagellates
+958,Melosira arctica,Melosira arctica,160537.0,1991,3,phytoplankton,Diatoms
+962,Eucampia groenlandica,Eucampia groenlandica,157430.0,1993,3,phytoplankton,Diatoms
+976,Coscinodiscus wailesii,Coscinodiscus wailesii,156632.0,1977,3,phytoplankton,Diatoms
+980,Actiniscus pentasterias,Actiniscus pentasterias,109717.0,1980,3,phytoplankton,Dinoflagellates
+981,Nitzschia longissima,Nitzschia longissima,149150.0,1979,3,phytoplankton,Diatoms
+984,Gyrodinium spp.,Gyrodinium,109476.0,1978,3,phytoplankton,Dinoflagellates
+1000,Proboscia alata,Proboscia alata,149168.0,1958,3,phytoplankton,Diatoms
+1001,Leptocylindrus mediterraneus,Leptocylindrus mediterraneus,149230.0,1958,3,phytoplankton,Diatoms
+1002,Proboscia inermis,Proboscia inermis,341501.0,1958,3,phytoplankton,Diatoms
+1568,Neodenticula seminae,Neodenticula seminae,196813.0,1997,3,phytoplankton,Diatoms
+1579,Ceratium symmetricum,Ceratium symmetricum,841767.0,2002,3,phytoplankton,Dinoflagellates
+1585,Rhizosolenia hebetata hiemalis,Rhizosolenia hebetata hiemalis,196794.0,2002,3,phytoplankton,Diatoms
+1601,Dinophysis acuminata,Dinophysis acuminata,109603.0,2004,3,phytoplankton,Dinoflagellates
+1602,Dinophysis acuta,Dinophysis acuta,109604.0,2004,3,phytoplankton,Dinoflagellates
+1603,Dinophysis caudata,Dinophysis caudata,109612.0,2004,3,phytoplankton,Dinoflagellates
+1604,Dinophysis norvegica,Dinophysis norvegica,109637.0,2004,3,phytoplankton,Dinoflagellates
+1606,Dinophysis sacculus,Dinophysis sacculus,232261.0,2004,3,phytoplankton,Dinoflagellates
+1607,Dinophysis tripos,Dinophysis tripos,109662.0,2004,3,phytoplankton,Dinoflagellates
+1612,Hyalochaete resting spore,Hyalochaete resting spore,370366.0,2005,3,phytoplankton,Diatoms
+1616,Dinophysis fortii,Dinophysis fortii,109624.0,2004,3,phytoplankton,Dinoflagellates
+1621,Fragilariopsis spp,Fragilariopsis,149313.0,2005,3,phytoplankton,Diatoms
+1623,Small Centric Diatoms (Unidentified),Diatoms,148971.0,2005,3,phytoplankton,Diatoms
+1624,Grammatophora spp.,Grammatophora,149335.0,2006,3,phytoplankton,Diatoms
+1627,Nitzschia bicapitata,Nitzschia bicapitata,162927.0,2005,3,phytoplankton,Diatoms
+1632,Dactyliosolen spp.,Dactyliosolen,149309.0,2005,3,phytoplankton,Diatoms
+1634,Eucampia spp.,Eucampia,149130.0,2005,3,phytoplankton,Diatoms
+1635,Fragilariopsis kerguelensis,Fragilariopsis kerguelensis,341555.0,2005,3,phytoplankton,Diatoms
+1639,Rhizosolenia spp.,Rhizosolenia,149069.0,2005,3,phytoplankton,Diatoms
+1642,Dinophysis punctata,Dinophysis punctata,109651.0,2005,3,phytoplankton,Dinoflagellates
+1679,Prorocentrum micans,Prorocentrum micans,110303.0,2007,3,phytoplankton,Dinoflagellates
+1680,Prorocentrum rostratum,Prorocentrum rostratum,110311.0,2007,3,phytoplankton,Dinoflagellates
+1681,Prorocentrum dentatum,Prorocentrum dentatum,110298.0,2007,3,phytoplankton,Dinoflagellates
+1682,Striatella spp.,Striatella,149176.0,2007,3,phytoplankton,Diatoms
+1690,Meringosphaera spp.,Meringosphaera,115075.0,2006,3,phytoplankton,Diatoms
+10375,Phalacroma rotundatum,Phalacroma rotundatum,162793.0,2004,3,phytoplankton,Dinoflagellates
+10615,Asterionellopsis glacialis,Asterionellopsis glacialis,149139.0,1958,3,phytoplankton,Diatoms
+10620,Prorocentrum spp. ('Exuviaella' type),Prorocentrum,109566.0,1960,3,phytoplankton,Dinoflagellates
+10622,Ephemera planamembranacea,Ephemera planamembranacea,341542.0,1962,3,phytoplankton,Diatoms
+10623,Pseudo-nitzschia delicatissima complex,Pseudo-nitzschia delicatissima complex,149153.0,1958,3,phytoplankton,Diatoms
+10624,Pseudo-nitzschia seriata complex,Pseudo-nitzschia seriata complex,149152.0,1958,3,phytoplankton,Diatoms
+10625,Trichodesmium spp.,Trichodesmium,,1958,3,phytoplankton,Diatoms
+10626,Podosira stelligera,Podosira stelligera,149060.0,1974,3,phytoplankton,Diatoms
+10629,Pseudosolenia calcar-avis,Pseudosolenia calcar-avis,163344.0,1960,3,phytoplankton,Diatoms
+10630,Guinardia cylindrus,Guinardia cylindrus,163241.0,1965,3,phytoplankton,Diatoms
+10631,Guinardia delicatula,Guinardia delicatula,149112.0,1958,3,phytoplankton,Diatoms
+10632,Dactyliosolen fragilissimus,Dactyliosolen fragilissimus,149310.0,1958,3,phytoplankton,Diatoms
+10634,Guinardia striata,Guinardia striata,149113.0,1958,3,phytoplankton,Diatoms
+10636,Detonula pumila,Detonula pumila,149647.0,1959,3,phytoplankton,Diatoms
+10638,Helicotheca tamesis,Helicotheca tamesis,157440.0,1958,3,phytoplankton,Diatoms
+10639,Goniodoma polyedricum,Goniodoma polyedricum,196828.0,1983,3,phytoplankton,Dinoflagellates
+10641,Lauderia annulata,Lauderia annulata,149135.0,1958,3,phytoplankton,Diatoms
+10668,Dinophyceae unidentified,Dinophyceae,19542.0,2010,3,phytoplankton,Dinoflagellates
+10680,Bacillaria paxillifera,Bacillaria paxillifera,163728.0,1958,3,phytoplankton,Diatoms
+10681,Corethron hystrix,Corethron hystrix,179596.0,1958,3,phytoplankton,Diatoms
+10682,Proboscia curvirostris,Proboscia curvirostris,613575.0,1958,3,phytoplankton,Diatoms
+10683,Proboscia indica,Proboscia indica,231887.0,1958,3,phytoplankton,Diatoms
+10684,Rhizosolenia imbricata,Rhizosolenia imbricata,149116.0,1958,3,phytoplankton,Diatoms
+10705,Membraneis spp.,Membraneis,291406.0,2011,3,phytoplankton,Diatoms
+10744,Ceratium dens,Ceratium dens,840628.0,2015,3,phytoplankton,Dinoflagellates
+10745,Ceratium spp. unidentified,Ceratium,494057.0,2014,3,phytoplankton,Dinoflagellates
+10754,Nitzschia/Pseudo-nitzschia spp. (unidentified),Pseudo-nitzschia,149151.0,1958,3,phytoplankton,Diatoms

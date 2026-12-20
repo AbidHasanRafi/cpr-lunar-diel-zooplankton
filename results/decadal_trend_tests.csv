@@ -1,0 +1,13 @@
+scope,name,k_taxa,slope_log_ratio_per_decade,se,p,note
+group,Chaetognaths,2,0.008691342705854756,0.017129059538282487,0.6118718146083291,pooled-estimate regression across 6 eras; balanced panel (taxa estimable in all eras)
+group,Copepods,34,-0.04751426730991104,0.03381707659773173,0.16001006988733113,pooled-estimate regression across 6 eras; balanced panel (taxa estimable in all eras)
+group,Diatoms,23,0.002215513588401483,0.009335899784842382,0.812415373291837,pooled-estimate regression across 6 eras; balanced panel (taxa estimable in all eras)
+group,Dinoflagellates,13,-0.001960616671378888,0.010691679757290672,0.8545015965312205,pooled-estimate regression across 6 eras; balanced panel (taxa estimable in all eras)
+group,Euphausiids,3,0.01807804828084674,0.048390716792102585,0.7087130593636036,pooled-estimate regression across 6 eras; balanced panel (taxa estimable in all eras)
+group,Fish eggs/larvae,2,0.02989789085523308,0.06491273036682535,0.6450957017153023,pooled-estimate regression across 6 eras; balanced panel (taxa estimable in all eras)
+group,Molluscs,3,0.137766306786608,0.028206864232582656,1.0388063347112356e-06,pooled-estimate regression across 6 eras; balanced panel (taxa estimable in all eras)
+group,Other crustaceans,4,-0.002001027580769681,0.11506252276645546,0.9861248606485187,pooled-estimate regression across 6 eras; balanced panel (taxa estimable in all eras)
+group,Other zooplankton/protozoa,2,0.0858977839744356,0.06885679088554317,0.21221987550771249,pooled-estimate regression across 6 eras; balanced panel (taxa estimable in all eras)
+guild,night-down,7,0.02354176615457406,0.012890310276371294,0.0678028370816701,pooled-estimate regression across 6 eras; balanced panel (taxa estimable in all eras)
+guild,night-up,36,-0.025237911896805423,0.030568275565458845,0.40901723170348414,pooled-estimate regression across 6 eras; balanced panel (taxa estimable in all eras)
+guild,no-diel-signal,44,0.0006872126054639112,0.007278401151272894,0.9247770603885056,pooled-estimate regression across 6 eras; balanced panel (taxa estimable in all eras)

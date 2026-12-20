@@ -1,0 +1,55 @@
+metric,value
+samples,90038
+tows,4811
+years,1958-2022
+taxa_in_dataset,413
+taxa_eligible,159
+samples_day/twilight/night,46209/5843/37986
+taxa_night_up_FDR5,53
+taxa_night_down_FDR5,12
+taxa_night_no_effect,94
+pooled_night_ratio_Copepods,"2.58 [2.13, 3.11] k=59"
+pooled_night_ratio_Diatoms,"0.92 [0.88, 0.95] k=36"
+pooled_night_ratio_Dinoflagellates,"0.87 [0.82, 0.93] k=22"
+taxa_moonlight_suppressed_FDR5,7
+taxa_moonlight_enhanced_FDR5,1
+ML_p90_night_samples,0.534
+placebo_test[real moon] night-up pooled ratio@p90,"0.83 [0.76, 0.91] sigNeg=7/48"
+placebo_test[placebo moon (+730 d)] night-up pooled ratio@p90,"1.07 [1.03, 1.12] sigNeg=0/48"
+placebo_test[placebo moon (-730 d)] night-up pooled ratio@p90,"1.08 [1.02, 1.15] sigNeg=0/48"
+placebo_test[real moon] ALL taxa sig-neg/sig-pos @q05,7/1 of 159
+placebo_test[placebo moon (+730 d)] ALL taxa sig-neg/sig-pos @q05,0/2 of 159
+placebo_test[placebo moon (-730 d)] ALL taxa sig-neg/sig-pos @q05,1/3 of 159
+night-up_guild_n,48
+night-up_guild_moonlight_suppressed_share,0.15
+night-up_guild_pooled_moonlight_ratio_ML1_vs_0,"0.71 [0.60, 0.84]"
+split_half_replication_night-down,5/13
+split_half_replication_night-up,46/48
+robust: quasi-Poisson night z vs fixed-effects log1p night z,spearman=0.90 sign_agree=0.86
+robust: night(<-6) vs night(<-12) coefficient,spearman=0.99 sign_agree=0.96
+robust: even-year vs odd-year night coefficient,spearman=0.73 sign_agree=0.73
+robust: night coefficient without vs with moonlight term,spearman=0.95 sign_agree=0.91
+robust: moonlight z: quasi-Poisson vs fixed-effects log1p,spearman=0.60 sign_agree=0.67
+robust: significant night taxa: sign agreed by FE-OLS,sign_agree=1.00
+midnight_sun_trend[night-up (even-year classification)],-0.193 (se 0.193) p_RE=0.318; neg 29/46
+midnight_sun_trend[night-down],-0.917 (se 0.331) p_RE=0.00559; neg 5/9
+midnight_sun_trend[no-diel-signal],-0.364 (se 0.154) p_RE=0.0179; neg 45/78
+midnight_sun_trend[copepods (all)],-0.418 (se 0.183) p_RE=0.0223; neg 37/53
+midnight_sun_trend[all eligible],-0.321 (se 0.110) p_RE=0.00348; neg 79/135
+midnight_sun_trend[EXPLORATORY S1-S3 slope: night-up],-0.208 (se 0.266) p_RE=0.435; neg 22/35
+midnight_sun_trend[EXPLORATORY S1-S3 slope: no-diel-signal],-0.570 (se 0.206) p_RE=0.0057; neg 34/67
+midnight_sun_trend[EXPLORATORY S1-S3 slope: night-down],-0.674 (se 0.443) p_RE=0.129; neg 2/8
+midnight_sun_trend[EXPLORATORY S1-S3 slope: all eligible],-0.428 (se 0.221) p_RE=0.0528; neg 58/111
+decadal_trend[group:Chaetognaths],0.009/decade (se 0.017) p=0.612
+decadal_trend[group:Copepods],-0.048/decade (se 0.034) p=0.16
+decadal_trend[group:Diatoms],0.002/decade (se 0.009) p=0.812
+decadal_trend[group:Dinoflagellates],-0.002/decade (se 0.011) p=0.855
+decadal_trend[group:Euphausiids],0.018/decade (se 0.048) p=0.709
+decadal_trend[group:Fish eggs/larvae],0.030/decade (se 0.065) p=0.645
+decadal_trend[group:Molluscs],0.138/decade (se 0.028) p=1.04e-06
+decadal_trend[group:Other crustaceans],-0.002/decade (se 0.115) p=0.986
+decadal_trend[group:Other zooplankton/protozoa],0.086/decade (se 0.069) p=0.212
+decadal_trend[guild:night-down],0.024/decade (se 0.013) p=0.0678
+decadal_trend[guild:night-up],-0.025/decade (se 0.031) p=0.409
+decadal_trend[guild:no-diel-signal],0.001/decade (se 0.007) p=0.925
+model_fits_not_converged,47 fits in 7 taxa (flagged any_fit_not_converged in taxon_light_effects.csv)

@@ -1,0 +1,7 @@
+comparison,n_taxa,spearman,pearson,sign_agreement
+quasi-Poisson night z vs fixed-effects log1p night z,159,0.8994447098160975,0.8997196197511094,0.8616352201257862
+night(<-6) vs night(<-12) coefficient,159,0.9886822307141152,0.9984765050685758,0.9622641509433962
+even-year vs odd-year night coefficient,155,0.725178047758693,0.9148579166473584,0.7290322580645161
+night coefficient without vs with moonlight term,159,0.9545288989730117,0.9951833123292966,0.9119496855345912
+moonlight z: quasi-Poisson vs fixed-effects log1p,159,0.5996865297348938,0.802395206345309,0.6666666666666666
+significant night taxa: sign agreed by FE-OLS,65,,,1.0

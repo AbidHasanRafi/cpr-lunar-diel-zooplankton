@@ -1,0 +1,13 @@
+group,n_taxa,n_night_up,n_night_down,n_moon_suppressed,n_moon_enhanced
+Amphipods,2,1,0,0,0
+Chaetognaths,2,2,0,0,0
+Copepods,59,37,2,7,0
+Diatoms,36,0,3,0,0
+Dinoflagellates,22,0,5,0,0
+Euphausiids,3,2,0,0,0
+Fish eggs/larvae,2,1,0,0,0
+Molluscs,4,3,0,0,0
+Other crustaceans,9,5,0,0,1
+Other phytoplankton,2,0,1,0,0
+Other zooplankton/protozoa,15,2,0,0,0
+Tunicates,3,0,1,0,0

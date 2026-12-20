@@ -1,0 +1,414 @@
+Accepted_ID,Taxon_Name,counting_method,DRI,n_blank,n_seen_not_counted,n_zero,n_positive_counted
+40,Calanus finmarchicus,1,1958,0,62,41898,48078
+41,Calanus helgolandicus,1,1958,0,14,86698,3326
+42,Calanus glacialis,1,1958,0,27,87133,2878
+43,Calanus V-VI Total (Atlantic-fin hel glac),1,1958,0,135,38709,51194
+44,Calanus hyperboreus,1,1958,0,12,88116,1910
+45,Neocalanus gracilis,1,1958,0,11,88287,1740
+47,Nannocalanus minor,1,1958,0,41,84291,5706
+48,Calanoides carinatus,1,1958,0,0,90018,20
+50,Rhincalanus nasutus,1,1958,0,7,89578,453
+51,Euchirella rostrata,1,1958,0,6,89000,1032
+53,Euchaeta acuta,1,1958,0,13,88771,1254
+55,Metridia lucens,1,1958,0,44,76738,13256
+56,Metridia longa,1,1958,0,6,86851,3181
+57,Pleuromamma robusta,1,1958,0,13,87382,2643
+58,Pleuromamma abdominalis,1,1958,0,56,86835,3147
+59,Pleuromamma borealis,1,1958,0,20,84271,5747
+60,Pleuromamma gracilis,1,1958,0,16,86528,3494
+61,Candacia armata,1,1958,0,6,88645,1387
+62,Labidocera spp. (Unidentified),1,1958,0,1,90012,25
+80,Tomopteris spp.,1,1958,0,44,88097,1897
+81,Gammaridea,1,1958,0,7,89680,351
+82,Hyperiidea (Total),1,1958,0,553,57081,32404
+83,Decapoda larvae (Total),1,1958,0,159,83132,6747
+84,Clione limacina,1,1958,0,15,87963,2060
+88,Euphausiacea Total,1,1958,0,4755,42375,42908
+89,Chaetognatha eyecount,1,1958,0,800,68544,20694
+90,Fish eggs (Total),1,1958,0,29,88204,1805
+91,Fish larvae,1,1958,0,1500,81748,6790
+310,Miracia efferata,1,1965,7559,2,82378,99
+319,Pontellina plumata,1,1958,0,1,89992,45
+320,Scaphocalanus echinatus,1,1965,7559,0,82459,20
+325,Urocorycaeus spp.,1,1961,1126,3,88683,226
+358,Pneumodermopsis canephora,1,1975,30196,0,59841,1
+369,Heterorhabdus spp. (Unidentified),1,1958,0,1,89983,54
+370,Aetideus armatus,1,1958,0,1,89933,104
+371,Amallothrix spp.,1,1964,5501,0,84536,1
+372,Anomalocera patersoni,1,1958,0,0,89995,43
+373,Candacia bipinnata,1,1965,7559,0,82319,160
+374,Candacia curta,1,1965,7559,0,82431,48
+375,Candacia ethiopica,1,1958,0,27,89436,575
+376,Candacia longimana,1,1967,12213,0,77805,20
+377,Candacia norvegica,1,1968,14654,0,75382,2
+378,Candacia pachydactyla,1,1961,1126,2,88677,233
+379,Candacia tenuimana,1,1964,5501,0,84535,2
+380,Centropages bradyi,1,1958,0,7,89316,715
+382,Centropages violaceus,1,1962,1954,6,87836,242
+383,Copilia spp.,1,1963,3705,7,86182,144
+386,Eucalanus hyalinus,1,1958,0,1,89954,83
+393,Euchaeta marina,1,1960,625,2,88407,1004
+394,Euchaeta media,1,1963,3705,0,86233,100
+395,Euchaeta pubera,1,1963,3705,0,86321,12
+396,Euchaeta spinosa,1,1958,0,0,90036,2
+398,Euchirella amoena,1,1963,3705,0,86329,4
+400,Euchirella curticauda,1,1958,0,0,90037,1
+401,Euchirella messinensis,1,1958,0,0,90016,22
+402,Euchirella pulchra,1,1963,3705,0,86329,4
+404,Haloptilus longicornis,1,1958,0,0,90035,3
+405,Haloptilus spiniceps,1,1963,3705,0,86327,6
+407,Heterorhabdus norvegicus,1,1958,0,2,89635,401
+408,Heterorhabdus papilliger,1,1958,0,1,89718,319
+409,Paracandacia bispinosa,1,1964,5501,0,84411,126
+410,Phaenna spinifera,1,1969,17026,0,73007,5
+411,Pleuromamma piseki,1,1960,625,20,87021,2372
+412,Pleuromamma xiphias,1,1958,0,6,89180,852
+413,Rhincalanus cornutus,1,1958,0,1,89867,170
+414,Sapphirina spp.,1,1958,0,23,89087,928
+415,Scolecithrix bradyi,1,1968,14654,1,75360,23
+416,Scolecithrix danae,1,1961,1126,8,88172,732
+417,Scottocalanus persecans,1,1964,5501,0,84534,3
+418,Undeuchaeta major,1,1958,0,2,89977,59
+419,Undeuchaeta plumosa,1,1958,0,11,88883,1144
+421,Undinula vulgaris,1,1963,3705,3,85550,780
+422,Xanthocalanus spp. (Unidentified),1,1966,9735,0,80302,1
+423,Neocalanus robustior,1,1967,12213,0,77802,23
+424,Paracandacia simplex,1,1958,0,1,89800,237
+425,Scaphocalanus spp. (Unidentified),1,1969,17026,1,72991,20
+427,Paracandacia spp. (Unidentified),1,1964,5501,1,84500,36
+428,Euchirella spp. (Unidentified),1,1958,0,4,89953,81
+429,Candacia spp. (Unidentified),1,1958,0,87,89309,642
+430,Candacia varicans,1,1968,14654,0,75382,2
+432,Heterostylites longicornis,1,1970,19552,0,70484,2
+434,Pleuromamma spp. (Unidentified),1,1958,0,133,86526,3379
+435,Undeuchaeta spp. (Unidentified),1,1958,0,2,89992,44
+440,Labidocera aestiva,1,1976,31604,1,58326,107
+449,Pycnogonida,1,1958,0,0,90036,2
+450,Polychaete larvae (unidentified),1,1958,0,60,89473,505
+454,Cumacea,1,1958,0,0,89937,101
+455,Sergestidae,1,1962,1954,31,86548,1505
+456,Isopoda (Total),1,1958,0,1,89981,56
+457,Lepas nauplii,1,1958,0,8,88905,1125
+458,Mysidacea,1,1958,0,28,89468,542
+459,Ostracoda,1,1958,0,38,86468,3532
+460,Echinoderm post larvae,1,1958,0,14,89924,100
+461,Cavolinia spp.,1,1967,12213,5,77704,116
+462,Creseis spp.,1,1970,19552,0,70457,29
+463,Diacria spp.,1,1958,0,2,90027,9
+464,Clio spp.,1,1958,0,13,89850,175
+466,Pterotrachea spp.,1,1961,1126,0,88893,19
+467,Parasitic Nematoda,1,1958,0,13,89858,167
+471,Cephalopoda larvae,1,1958,0,70,89702,266
+472,Firoloida spp.,1,1958,0,1,90014,23
+473,Notobranchaea spp.,1,1971,22205,0,67832,1
+475,Carinaria spp.,1,1970,19552,0,70482,4
+476,Cuvierina spp.,1,1968,14654,0,75378,6
+480,Gymnosomata (Unidentified),1,1958,0,1,89947,90
+488,Peraclis spp.,1,1962,1954,0,88076,8
+509,Stomatopoda,1,1958,0,4,89938,96
+510,Branchiostoma lanceolatum,1,1958,0,0,90025,13
+601,Haloptilus acutifrons,1,1999,49895,0,40139,4
+604,Augaptilus spp.,1,1982,38289,0,51748,1
+626,Amphipoda (Unidentified),1,2009,67496,0,22524,18
+955,Pseudochirella spp.,1,1985,39617,0,50420,1
+961,Labidocera acutifrons,1,1991,40412,0,49549,77
+963,Oculosetella gracilis,1,1992,41197,0,48839,2
+977,Salpidae (Total),1,1958,0,55,88830,1153
+978,Doliolidae,1,1958,0,6,89439,593
+985,Alteutha spp.,1,1994,43467,2,46418,151
+988,Pontellopsis regalis,1,2001,53461,0,36575,2
+997,Corycaeus speciosus,1,1997,47068,5,42586,379
+999,Lucifer spp.,1,1997,47068,15,42605,350
+1570,Neocalanus spp. (unidentified),1,2000,51539,7,38442,50
+1574,Paraeuchaeta spp.,1,2006,62713,2,27310,13
+1576,Scolecithrix spp. (Unidentified),1,1999,49895,0,40125,18
+1577,Mollusca (Unidentified),1,1999,49895,32,40027,84
+1592,Lepas cypris,1,2002,55476,3,34528,31
+1593,Pontellidae (Unidentified),1,2002,55476,2,34529,31
+1599,Heterophryxus appendiculatus,1,2004,58976,0,31052,10
+1618,Pipefish,1,2006,62713,2,27305,18
+1622,Heterorhabdus oikoumenikis,1,2005,60950,0,29085,3
+1677,Metridia spp. (V-VI) (unidentified),1,2007,64675,22,25110,231
+1678,Brachiopod larvae,1,2015,78091,0,11925,22
+5500,Ammodytidae,1,2006,62713,0,27296,29
+10066,Siphonostomatoida,1,1958,0,2,89974,62
+10069,Monstrilloida,1,2014,76032,0,14005,1
+10588,Mesocalanus tenuicornis,1,1958,0,7,89674,357
+10593,Caprelloidea,1,1958,0,0,90008,30
+10594,Aetideus giesbrechti,1,1964,5501,0,84506,31
+10595,Aetideus spp. (Unidentified),1,2002,55476,0,34559,3
+10596,Subeucalanus crassus,1,1958,0,0,89969,69
+10598,Subeucalanus monachus,1,1965,7559,0,82380,99
+10599,Subeucalanus mucronatus,1,1964,5501,0,84525,12
+10600,Subeucalanus pileatus,1,1967,12213,0,77817,8
+10601,Eucalanidae (unidentified),1,1958,0,10,89624,404
+10602,Paraeuchaeta glacialis,1,1964,5501,0,84535,2
+10603,Paraeuchaeta gracilis,1,1958,0,1,90031,6
+10604,Paraeuchaeta hebes,1,1958,0,2,89970,66
+10605,Paraeuchaeta norvegica,1,1958,0,47,78417,11574
+10606,Euchaetidae (unidentified),1,1958,0,142,87920,1976
+10607,Paraeuchaeta tonsa,1,1958,0,0,90036,2
+10608,Gaetanus spp. (unidentified),1,1963,3705,0,86332,1
+10609,Gaetanus tenuispinus,1,1974,28717,0,61319,2
+10610,Parathalestris croni,1,1958,0,0,89967,71
+10695,Aetideus acutus,1,2012,72360,0,17675,3
+10703,Atlanta/Oxygyrus,1,2014,76032,1,13871,134
+10737,Corolla-like mollusc,1,2016,80030,0,10007,1
+1,Calanus I-IV,2,1958,0,11140,54528,24370
+3,Para-Pseudocalanus spp.,2,1958,0,3182,65748,21108
+4,Temora longicornis,2,1958,0,2438,82202,5398
+5,Acartia spp. (unidentified),2,1958,0,1143,85398,3497
+6,Centropages typicus,2,1958,0,3340,80108,6590
+7,Centropages hamatus,2,1958,0,1054,86895,2089
+8,Isias clavipes,2,1958,0,2,90036,0
+9,Clausocalanus spp.,2,1958,0,3295,83162,3581
+10,Oithona spp.,2,1958,0,2277,69269,18492
+11,Corycaeus spp.,2,1958,0,1477,87920,641
+12,Calanus Total Traverse,2,1958,0,2193,53271,34574
+13,Total Copepods,2,1958,0,2711,30910,56417
+19,Centropages furcatus,2,1974,28717,43,61254,24
+21,Farranula gracilis,2,1974,28717,6,61288,27
+22,Farranula spp. (Unidentified),2,1974,28717,41,61263,17
+30,Podon spp.,2,1958,0,303,88801,934
+31,Evadne spp.,2,1958,0,753,86939,2346
+34,Chaetognatha Traverse,2,1958,0,1021,82112,6905
+35,Cyphonautes,2,1958,0,756,88782,500
+36,Echinoderm larvae,2,1958,0,171,87320,2547
+39,Clione shells,2,1958,0,0,90034,4
+134,Dictyocysta spp.,2,1996,45935,67,41138,2898
+135,Parafavella gigantea,2,1996,45935,77,40933,3093
+148,Penilia avirostris,2,1997,47068,3,42857,110
+197,Halosphaera spp.,2,1996,45935,254,43391,458
+270,Favella serrata,2,1996,45935,2,43991,110
+300,Acartia danae,2,1964,5501,171,84251,115
+301,Acrocalanus spp.,2,1961,1126,9,88898,5
+303,Candacia I-IV,2,1958,0,319,89573,146
+304,Ctenocalanus vanus,2,1959,193,7,89808,30
+306,Harpacticoida Total Traverse,2,1958,0,529,88175,1334
+307,Euterpina acutifrons,2,1964,5501,3,84530,4
+309,Macrosetella gracilis,2,1965,7559,58,82393,28
+311,Lubbockia spp.,2,1958,0,7,90019,12
+312,Lucicutia spp.,2,1958,0,1207,88508,323
+313,Mecynocera clausi,2,1958,0,376,89219,443
+314,Metridia I-IV,2,1958,0,815,88569,654
+315,Metridia Total traverse,2,1958,0,354,87014,2670
+316,Microcalanus spp.,2,1958,0,10,90017,11
+321,Scolecithricella spp.,2,1958,0,1670,87756,612
+322,Temora stylifera,2,1963,3705,483,85656,194
+323,Temora turbinata,2,1968,14654,53,75293,38
+324,Tortanus discaudatus,2,1961,1126,285,88548,79
+326,Copepod nauplii,2,1958,0,438,78079,11521
+328,Acartia negligens,2,1970,19552,30,70436,20
+329,Diaixis hibernica,2,1962,1954,1,88083,0
+347,Copepod eggs,2,1993,42306,107,41008,6617
+350,Cirripede larvae (Total),2,1958,0,566,88557,915
+351,Euphausiacea calyptopis,2,1958,0,1104,87921,1013
+352,Euphausiacea nauplii,2,1961,1126,65,88579,268
+353,Euphausiacea eggs,2,1961,1126,77,88745,90
+354,Foraminifera (Total),2,1993,42306,495,31733,15504
+355,Radiolaria Total,2,1993,42306,261,41316,6155
+357,Zoothamnium pelagicum,2,1992,41197,19,48522,300
+431,Centropages spp. (Unidentified),2,1958,0,284,89060,694
+634,Ptychocylis spp.,2,1996,45935,26,43608,469
+805,Tintinnopsis spp.,2,1996,45935,22,43382,699
+807,Pacillina arctica incertae sedis,2,1996,45935,9,44082,12
+813,Spiny egg (Candacia egg),2,1997,47068,14,42900,56
+946,Rotifer eggs,2,1980,36898,3,53091,46
+951,Spindelei,2,1983,38713,2,51317,6
+974,Fusopsis incertae sedis,2,1977,33359,67,56429,183
+1543,Echinospira larvae,2,1999,49895,4,40136,3
+1549,Acartia tonsa,2,2002,55476,4,34554,4
+1551,Centropages abdominalis,2,2002,55476,1,34561,0
+1588,Thecosomata (Pacific),2,2002,55476,1,34561,0
+1608,Acantharia spp,2,2004,58976,57,28762,2243
+1609,Radiolaria non-Acantharian,2,2004,58976,167,28254,2641
+1628,Paracalanus spp.,2,2008,65841,354,22707,1136
+1629,Microsetella spp.,2,2005,60950,87,28656,345
+1644,Ctenocalanus spp. (Unidentified),2,2005,60950,8,29065,15
+1648,Small Calanoid copepod (Unidentified),2,2005,60950,0,29082,6
+1654,Thecosomata (Antarctic),2,2005,60950,1,29087,0
+10031,Appendicularia,2,1958,0,1233,76697,12108
+10532,Nematocysts (+),2,2011,70887,5885,13266,0
+10587,Clytemnestridae,2,1965,7559,57,82393,29
+10590,Bivalvia larvae,2,1958,0,376,88959,703
+10671,Tintinnida Total,2,1993,42306,393,36925,10414
+10673,Thecosomata (North Atlantic),2,1958,0,8654,71964,9420
+10742,Pseudocalanus spp. adult Total,2,1958,0,1654,82480,5904
+10749,Cladocera unidentified,2,2018,83297,1,6738,2
+101,Paralia sulcata,3,1958,0,515,89188,335
+102,Skeletonema costatum,3,1958,0,58,88560,1420
+103,Thalassiosira spp.,3,1958,0,1681,68952,19405
+104,Dactyliosolen antarcticus,3,1958,0,59,89669,310
+107,Rhizosolenia styliformis,3,1958,0,1308,84474,4256
+108,Rhizosolenia hebetata semispina,3,1958,0,439,84235,5364
+112,Chaetoceros(Hyalochaete) spp.,3,1958,0,1127,74633,14278
+113,Chaetoceros(Phaeoceros) spp.,3,1958,0,2410,68121,19507
+114,Odontella sinensis,3,1958,0,102,89843,93
+116,Thalassiothrix longissima,3,1958,0,2764,76086,11188
+117,Thalassionema nitzschioides,3,1958,0,1390,78813,9835
+121,Ceratium fusus,3,1958,0,8009,68646,13383
+122,Ceratium furca,3,1958,0,2414,84612,3012
+123,Ceratium lineatum,3,1958,0,1223,86456,2359
+124,Ceratium tripos,3,1958,0,5768,79943,4327
+125,Ceratium macroceros,3,1958,0,3656,84360,2022
+126,Ceratium horridum,3,1958,0,2620,85728,1690
+127,Ceratium longipes,3,1958,0,3986,81607,4445
+128,Ceratium arcticum,3,1958,0,4418,80344,5276
+130,Dinoflagellate cysts (Total),3,1993,42306,987,45160,1585
+131,Ceratium kofoidii,3,1974,28717,2,61312,7
+132,Pyrophacus spp.,3,1975,30196,27,59806,9
+133,Polykrikos schwartzii cysts,3,1993,42306,471,47151,110
+151,Actinoptychus spp.,3,1960,625,6,89400,7
+152,Asteromphalus spp.,3,1958,0,8,90016,14
+154,Bacteriastrum spp.,3,1958,0,183,88569,1286
+155,Bellerochea malleus,3,1958,0,56,89954,28
+156,Biddulphia alternans,3,1958,0,29,89925,84
+157,Odontella aurita,3,1958,0,166,89409,463
+160,Odontella regia,3,1958,0,4,90022,12
+161,Odontella rhombus,3,1958,0,1,90036,1
+162,Cerataulina pelagica,3,1958,0,1,90020,17
+163,Climacodium frauenfeldianum,3,1963,3705,19,86293,21
+165,Coscinodiscus concinnus,3,1958,0,991,88427,620
+166,Coscinodiscus spp. (Unidentified),3,1958,0,2556,85634,1848
+167,Detonula confervacea,3,1963,3705,41,86039,253
+168,Ditylum brightwellii,3,1958,0,87,89551,400
+169,Eucampia zodiacus,3,1958,0,15,89902,121
+171,Guinardia flaccida,3,1958,0,16,89986,36
+172,Gyrosigma spp.,3,1958,0,244,89587,207
+173,Hemiaulus spp.,3,1959,193,63,89631,151
+175,Leptocylindrus danicus,3,1958,0,5,89825,208
+176,Navicula spp.,3,1958,0,168,88456,1414
+177,Cylindrotheca closterium,3,1958,0,37,89084,917
+178,Rhaphoneis amphiceros,3,1958,0,25,89950,63
+179,Planktoniella sol,3,1961,1126,61,88828,23
+180,Rhizosolenia acuminata,3,1961,1126,53,88657,202
+182,Rhizosolenia bergonii,3,1958,0,62,89839,137
+187,Rhizosolenia setigera,3,1958,0,25,89814,199
+190,Stephanopyxis spp.,3,1958,0,59,89883,96
+192,Surirella spp.,3,1960,625,0,89409,4
+194,Phaeocystis pouchetii,3,1958,0,156,89881,1
+195,Coccolithaceae (Total),3,1993,42306,672,39855,7205
+196,Pterosperma spp. (Total),3,1968,14654,245,74991,148
+198,Silicoflagellates,3,1993,42306,1089,37116,9527
+200,Odontella mobiliensis,3,1958,0,0,90036,2
+203,Pachysphaera spp.,3,1973,26942,59,62974,63
+217,Ceratium falcatum,3,1977,33359,13,56662,4
+219,Ceratium breve,3,1974,28717,3,61315,3
+220,Amphisolenia spp.,3,1967,12213,74,77742,9
+221,Ceratium arietinum,3,1958,0,149,89854,35
+222,Ceratium azoricum,3,1958,0,270,89681,87
+223,Ceratium belone,3,1959,193,14,89826,5
+224,Ceratium bucephalum,3,1958,0,352,89564,122
+225,Ceratium buceros,3,1958,0,39,89995,4
+226,Ceratium candelabrum,3,1958,0,413,89527,98
+227,Ceratium carriense,3,1958,0,435,89502,101
+228,Ceratium compressum,3,1963,3705,41,86280,12
+229,Ceratium declinatum,3,1959,193,90,89729,26
+230,Ceratium extensum,3,1958,0,488,89382,168
+231,Ceratium gibberum,3,1958,0,73,89957,8
+232,Ceratium hexacanthum,3,1958,0,718,89106,214
+233,Ceratium inflatum,3,1965,7559,8,82470,1
+234,Ceratium karstenii,3,1964,5501,27,84509,1
+235,Ceratium lamellicorne,3,1965,7559,61,82405,13
+236,Ceratium lunula,3,1958,0,15,90023,0
+237,Ceratium massiliense,3,1958,0,1000,88782,256
+238,Ceratium minutum,3,1958,0,251,89474,313
+239,Ceratium pavillardii,3,1959,193,3,89842,0
+240,Ceratium pentagonum,3,1958,0,213,89765,60
+241,Ceratium petersii,3,1965,7559,0,82476,3
+242,Ceratium platycorne,3,1958,0,15,90021,2
+243,Ceratium praelongum,3,1966,9735,2,80299,2
+244,Ceratium pulchellum,3,1958,0,40,89997,1
+245,Ceratium setaceum,3,1958,0,6,90026,6
+246,Ceratium teres,3,1958,0,141,89805,92
+247,Ceratium trichoceros,3,1961,1126,694,87999,219
+248,Ceratium vultur,3,1965,7559,29,82447,3
+249,Ceratocorys spp.,3,1964,5501,48,84479,10
+250,Cladopyxis spp.,3,1965,7559,427,81357,695
+251,Dinophysis spp. Total,3,1958,0,2889,85937,1212
+253,Gonyaulax spp.,3,1960,625,1455,87000,958
+254,Oxytoxum spp.,3,1958,0,422,89088,528
+255,Protoperidinium spp.,3,1958,0,5117,82051,2870
+256,Histioneis spp.,3,1973,26942,2,63093,1
+257,Podolampas spp.,3,1960,625,211,89093,109
+258,Pronoctiluca pelagica,3,1958,0,1,90021,16
+259,Prorocentrum spp. Total,3,1958,0,274,89393,371
+261,Ceratium contortum,3,1969,17026,15,72995,2
+262,Ceratium falcatiforme,3,1969,17026,25,72985,2
+263,Ceratium longirostrum,3,1969,17026,8,73004,0
+264,Ptychodiscus noctiluca,3,1969,17026,11,72997,4
+265,Centrodinium spp.,3,1970,19552,4,70482,0
+266,Cystodinium spp.,3,1967,12213,16,77802,7
+267,Ornithocercus spp.,3,1970,19552,28,70455,3
+268,Pyrocystis spp.,3,1965,7559,27,82447,5
+269,Ceratium ranipes,3,1971,22205,11,67819,3
+271,Glenodinium spp.,3,1966,9735,34,80252,17
+275,Gymnodinium spp.,3,1974,28717,3,61302,16
+276,Katodinium spp.,3,1975,30196,1,59836,5
+750,Noctiluca scintillans,3,1981,37711,17,52288,22
+806,Hexasterias problematica,3,1996,45935,32,44063,8
+818,Phalacroma spp.,3,1996,45935,13,44081,9
+947,Diploneis spp.,3,1981,37711,0,52323,4
+950,Scrippsiella spp.,3,1982,38289,98,50743,908
+956,Blepharocysta paulsenii,3,1987,40412,5,49619,2
+958,Melosira arctica,3,1991,40412,1,49624,1
+962,Eucampia groenlandica,3,1993,42306,0,47725,7
+976,Coscinodiscus wailesii,3,1977,33359,146,56374,159
+980,Actiniscus pentasterias,3,1980,36898,24,53054,62
+981,Nitzschia longissima,3,1979,35831,4,54154,49
+984,Gyrodinium spp.,3,1978,34938,3,55084,13
+1000,Proboscia alata,3,1958,0,201,87164,2673
+1001,Leptocylindrus mediterraneus,3,1958,0,169,87241,2628
+1002,Proboscia inermis,3,1958,0,61,88978,999
+1568,Neodenticula seminae,3,1997,47068,35,42827,108
+1579,Ceratium symmetricum,3,2002,55476,2,34559,1
+1585,Rhizosolenia hebetata hiemalis,3,2002,55476,8,34550,4
+1601,Dinophysis acuminata,3,2004,58976,84,30934,44
+1602,Dinophysis acuta,3,2004,58976,637,30194,231
+1603,Dinophysis caudata,3,2004,58976,63,30981,18
+1604,Dinophysis norvegica,3,2004,58976,212,30761,89
+1606,Dinophysis sacculus,3,2004,58976,13,31049,0
+1607,Dinophysis tripos,3,2004,58976,494,30440,128
+1612,Hyalochaete resting spore,3,2005,60950,19,28772,297
+1616,Dinophysis fortii,3,2004,58976,5,31056,1
+1621,Fragilariopsis spp,3,2005,60950,2,29086,0
+1623,Small Centric Diatoms (Unidentified),3,2005,60950,19,28800,269
+1624,Grammatophora spp.,3,2006,62713,2,27322,1
+1627,Nitzschia bicapitata,3,2005,60950,29,28918,141
+1632,Dactyliosolen spp.,3,2005,60950,0,29086,2
+1634,Eucampia spp.,3,2005,60950,3,29076,9
+1635,Fragilariopsis kerguelensis,3,2005,60950,1,29087,0
+1639,Rhizosolenia spp.,3,2005,60950,2,29079,7
+1642,Dinophysis punctata,3,2005,60950,0,29087,1
+1679,Prorocentrum micans,3,2007,64675,54,25228,81
+1680,Prorocentrum rostratum,3,2007,64675,3,25357,3
+1681,Prorocentrum dentatum,3,2007,64675,4,25349,10
+1682,Striatella spp.,3,2007,64675,1,25362,0
+1690,Meringosphaera spp.,3,2006,62713,0,27324,1
+10375,Phalacroma rotundatum,3,2004,58976,39,31001,22
+10615,Asterionellopsis glacialis,3,1958,0,17,89656,365
+10620,Prorocentrum spp. ('Exuviaella' type),3,1960,625,193,87454,1766
+10622,Ephemera planamembranacea,3,1962,1954,44,86758,1282
+10623,Pseudo-nitzschia delicatissima complex,3,1958,0,158,83337,6543
+10624,Pseudo-nitzschia seriata complex,3,1958,0,212,83619,6207
+10625,Trichodesmium spp.,3,1958,0,260,89584,194
+10626,Podosira stelligera,3,1974,28717,11,61300,10
+10629,Pseudosolenia calcar-avis,3,1960,625,32,89242,139
+10630,Guinardia cylindrus,3,1965,7559,1,82469,9
+10631,Guinardia delicatula,3,1958,0,22,89759,257
+10632,Dactyliosolen fragilissimus,3,1958,0,6,89911,121
+10634,Guinardia striata,3,1958,0,30,89692,316
+10636,Detonula pumila,3,1959,193,7,89788,50
+10638,Helicotheca tamesis,3,1958,0,1,90033,4
+10639,Goniodoma polyedricum,3,1983,38713,45,51271,9
+10641,Lauderia annulata,3,1958,0,59,89801,178
+10668,Dinophyceae unidentified,3,2010,69197,50,20666,125
+10680,Bacillaria paxillifera,3,1958,0,8,89989,41
+10681,Corethron hystrix,3,1958,0,219,88714,1105
+10682,Proboscia curvirostris,3,1958,0,7,89977,54
+10683,Proboscia indica,3,1958,0,79,89289,670
+10684,Rhizosolenia imbricata,3,1958,0,133,88283,1622
+10705,Membraneis spp.,3,2011,70887,0,19149,2
+10744,Ceratium dens,3,2015,78091,6,11938,3
+10745,Ceratium spp. unidentified,3,2014,76032,17,13919,70
+10754,Nitzschia/Pseudo-nitzschia spp. (unidentified),3,1958,0,93,88639,1306
